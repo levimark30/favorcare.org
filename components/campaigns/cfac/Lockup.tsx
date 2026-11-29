@@ -13,9 +13,9 @@ export interface CfacLockupProps {
 }
 
 const SIZE = {
-  nav: { fc: "h-5 md:h-6 lg:h-7", cfac: "h-3 md:h-3.5", x: "text-sm" },
-  footer: { fc: "h-12", cfac: "h-6", x: "text-2xl" },
-  stacked: { fc: "h-8", cfac: "h-5", x: "text-xl" },
+  nav: { fc: "h-5 md:h-6 lg:h-7", cfac: "h-8 md:h-9 lg:h-10", x: "text-sm" },
+  footer: { fc: "h-12", cfac: "h-16", x: "text-2xl" },
+  stacked: { fc: "h-8", cfac: "h-14", x: "text-xl" },
 } as const;
 
 /**
